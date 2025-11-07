@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  text-align: center;
+  padding-top: 50px;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.progress-container {
+  width: 100%;
+  background-color: #ddd;
+  border-radius: 25px;
+  overflow: hidden;
+  height: 30px;
+  margin: 20px 0;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: #4caf50;
+  transition: width 0.1s linear;
+}
+
+#money-display {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 48px;
+  color: green;
+  font-weight: bold;
+}
+
+#money-display {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 48px;
+  color: green;
+  font-weight: bold;
+}
+
+#shop-menu {
+  text-align: center;
+  margin-top: 100px;
+}
+
+#shop-menu h2 {
+  font-size: 36px;
+  color: #333;
+}
+
+#shop-menu p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+#shop-menu button {
+  padding: 10px 20px;
+  font-size: 18px;
+}
